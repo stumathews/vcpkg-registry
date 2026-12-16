@@ -1,6 +1,6 @@
 {
   "name": "cppgamelib",
-  "version": "1.2.68",
+  "version": "1.2.69",
   "description": "C++ game library for creating simple real-time 2D games",
   "homepage": "https://github.com/stumathews/CppGameLib",
   "license": "MIT",
@@ -21,5 +21,11 @@
       "name": "vcpkg-cmake-config",
       "host": true
     }
-  ]
+  ],
+  "features": {
+        "http": {
+            "description": "HTTP support",
+            "dependencies": ["curl"]
+        }
+    }
 }
