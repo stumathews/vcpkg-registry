@@ -23,9 +23,11 @@
     }
   ],
   "features": {
-        "http": {
-            "description": "HTTP support",
-            "dependencies": ["curl"]
-        }
+    "http": {
+      "description": "HTTP support",
+      "dependencies": [
+        "curl"
+      ]
     }
+  }
 }
