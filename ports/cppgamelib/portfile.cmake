@@ -12,6 +12,8 @@ vcpkg_check_features(
         http CPPGAMELIB_WITH_HTTP
 )
 
+message(STATUS "CppGameLib feature options: ${FEATURE_OPTIONS}")
+
 vcpkg_cmake_configure(
     SOURCE_PATH "${SOURCE_PATH}"
     OPTIONS ${FEATURE_OPTIONS}
