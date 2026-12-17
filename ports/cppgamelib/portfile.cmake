@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO stumathews/cppgamelib
-    REF v1.2.70
-    SHA512 299efa18f5495cbfd5194984bed42a7a092c2db93dacff7ab47107baa11656e1761a5a99fd534ebba10ba31c0780e2f42443fc854a48222c8019312dd8ac83aa
+    REF v1.2.71
+    SHA512 71467481fc6871aff043065a0063df32d3fcebabe4bf22ef18af27f64e202cda3e84f1838bc3da8b951336d614b85755331cc48a8a11b5b45e007bbd3bf20f73 
     HEAD_REF master
 )
 
