@@ -1,7 +1,7 @@
 {
   "default": {
     "cppgamelib": {
-      "baseline": "1.2.76",
+      "baseline": "1.2.77",
       "port-version": 0
     },
     "cppgamenetlib": {
