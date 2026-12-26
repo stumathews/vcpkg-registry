@@ -13,7 +13,7 @@
       "port-version": 0
     },
     "mazer": {
-      "baseline": "0.4.18",
+      "baseline": "0.4.19",
       "port-version": 0
     },
     "testlib": {
