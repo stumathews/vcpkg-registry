@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO stumathews/mazerlib
-    REF v0.4.16
-    SHA512 f06b80bdf84c6ac2f5657fb9fd0d9129927fc47b2aef9f9e607550a689460e6c2b90cc0754b61a725be9dc25cfeab79b014f659f22d0aaf3f5557b18f19ca1a7
+    REF v0.4.17
+    SHA512 d92b23dbe21b159c5eaf4cb024ad57b11e20f97aa89501e1bdbe581d5a3e5d42d9b71800d8347a170768351ae1bbbed9636b5f303b2132a76e7081eba70d2866 
 
     HEAD_REF master
 )
